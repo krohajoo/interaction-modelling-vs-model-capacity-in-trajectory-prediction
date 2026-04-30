@@ -1,0 +1,68 @@
+folders:
+  root: download
+
+  scenes:
+    zara1:
+      - crowds_zara01
+    zara2:
+      - crowds_zara02
+    univ:
+      - students001
+      - students003
+    eth:
+      - biwi_eth
+    hotel:
+      - biwi_hotel
+
+  splits:
+    train: "_train"
+    val: "_val"
+    test: ""
+
+training:
+  batch_size: 16
+  seeds: [0, 1, 2]
+  max_epochs: 100
+  lr: 0.001
+  num_workers: 0
+  pin_memory: true
+
+models:
+  small:
+    EgoLSTM:
+      hidden_size: 48
+      num_layers: 1
+    SocialLSTM:
+      hidden_size: 16
+      num_layers: 1
+      N: 32
+      n: 8
+    SocialAttentionLSTM:
+      hidden_size: 24
+      num_layers: 1
+
+  medium:
+    EgoLSTM:
+      hidden_size: 98
+      num_layers: 1
+    SocialLSTM:
+      hidden_size: 32
+      num_layers: 1
+      N: 32
+      n: 8
+    SocialAttentionLSTM:
+      hidden_size: 48
+      num_layers: 1
+
+  large:
+    EgoLSTM:
+      hidden_size: 150
+      num_layers: 1
+    SocialLSTM:
+      hidden_size: 48
+      num_layers: 1
+      N: 32
+      n: 8
+    SocialAttentionLSTM:
+      hidden_size: 64
+      num_layers: 1

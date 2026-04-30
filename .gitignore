@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# Logs & artifacts
+logs/
+results/*.png
+results/*.csv
+
+# Optional: keep summary if gewünscht
+!results/summary.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignore writeup directory
+/writeup
